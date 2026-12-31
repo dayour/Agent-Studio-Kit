@@ -11,9 +11,11 @@
     "prebuild": "npm install"
   },
   "dependencies": {
-    "@azure/msal-node": "^5.0.5",
+    "@azure/msal-node": "^7.1.0",
     "@microsoft/agents-activity": "^1.1.0",
     "@microsoft/agents-copilotstudio-client": "^1.1.0",
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/api-logs": "^0.223.0",
     "js-yaml": "^4.1.0"
   },
   "devDependencies": {
